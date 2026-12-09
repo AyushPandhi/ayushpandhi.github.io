@@ -15,4 +15,4 @@ Another avenue of my interest includes understanding the role of magnetic fields
 
 Much of my research is conducted as a part of scientific collaborations, working with researchers across the world. Currently I am a part of the: Canadian Hydrogen Intensity Mapping fast radio burst ([CHIME/FRB](https://chime-experiment.ca/en)) experiment, Canadian Hydrogen Observatory and Radio-transient Detector ([CHORD](https://www.chord-observatory.ca/)), Polarisation Sky Survey of the Universe's Magnetism ([POSSUM](https://askap.org/possum/)) collaboration, Green Bank Ammonia Survey ([GAS](https://greenbankobservatory.org/science/gbt-surveys/gas/)), and Interstellar Magnetic Field Inference Engine ([IMAGINE](https://www.astro.ru.nl/imagine/)) consortium.
 
-You can download my CV [here](https://github.com/user-attachments/files/36104786/cv_20261209.pdf) and contact me at ayush.pandhi@mcgill.ca.
+You can download my CV [here](https://github.com/user-attachments/files/36105073/cv_20261209.pdf) and contact me at ayush.pandhi@mcgill.ca.
